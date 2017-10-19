@@ -20,7 +20,7 @@ D.v("This is a VERBOSE message");
 D.s("This is a SUCCESS message");
 ```
 
-#### You can also pass in a reference to an object for it's class name to show up in the prefix of the log
+You can also pass in a reference to an object for it's class name to show up in the prefix of the log
 
 ``` java
 // Without specifying an object, your plugin instance is assumed.
